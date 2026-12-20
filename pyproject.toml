@@ -1,0 +1,28 @@
+[project]
+name = "lijingspa"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "phycomp",email = "phycomp@gmail.com"}
+]
+license = {text = "GPL"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit-extras (>=0.5.0,<0.6.0)",
+    "streamlit-folium (>=0.24.0,<0.25.0)",
+    "psycopg-binary (>=3.2.4,<4.0.0)",
+    "psycopg (>=3.2.4,<4.0.0)",
+    "streamlit-carousel (>=1.1.2,<2.0.0)",
+    "streamlit-oauth (>=0.1.14,<0.2.0)",
+    "pynvim (>=0.5.2,<0.6.0)",
+    "authlib (>=1.5.1,<2.0.0)",
+    "twstock (>=1.4.0,<2.0.0)",
+    "yfinance (>=0.2.61,<0.3.0)",
+    "html5lib (>=1.1,<2.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
